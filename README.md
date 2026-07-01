@@ -1,5 +1,5 @@
-# HR Analytics Dashboard - Power B
-I
+# HR Analytics Dashboard - Power Bi
+
 
 ## Project Overview
 
@@ -79,7 +79,6 @@ The goal of this dashboard is to help HR teams understand employee attrition, wo
 
 
 ## Dashboard Preview
-!
-[Dashboard Preview](Images/dashboard-overview.png)
+![Dashboard Preview](dashboard-overview.png)
 ## Author
 Reemmajde
